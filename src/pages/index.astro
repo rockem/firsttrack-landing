@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+import Hero from '../components/Hero.astro';
+import WaitlistForm from '../components/WaitlistForm.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>FirstTrack - Capture Your Musical Ideas</title>
+		<meta name="description" content="The voice recording app built for musicians, songwriters, and producers. Never lose a melody, lyric, or idea again." />
+	</head>
+	<body class="bg-neutral-50 min-h-screen text-neutral-900">
+		<div class="container mx-auto px-4 py-20 md:py-32">
+			<div class="max-w-5xl mx-auto">
+				<!-- Hero Section with Form -->
+				<div class="grid lg:grid-cols-2 gap-20 items-center">
+					<div class="order-1">
+						<Hero />
+					</div>
+					<div class="order-2">
+						<WaitlistForm />
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
